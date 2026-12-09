@@ -1,4 +1,4 @@
-# JAY | DYO ; https://open.spotify.com/track/3siwsiaEoU4Kuuc9WKMUy5?si=ecf0953f81954f40
+# JAY | DYO
 
 <img width="150" height="20" alt="tumblr_f272e85c84faa1afe47e1c85fbd42ee2_30bbfb16_250" src="https://github.com/user-attachments/assets/96e250b8-2229-438a-8ed2-c88d643e8657" /> <img width="150" height="20" alt="tumblr_34249ac1d17686f4f1c5bbc33f3bf9bf_8a30915d_250" src="https://github.com/user-attachments/assets/e9e1ce7e-9761-4262-aea4-13456890af47" /> 
 
